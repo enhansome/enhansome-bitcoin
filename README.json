@@ -19,7 +19,7 @@
             "open_issues": 20,
             "owner": "richardkiss",
             "repo": "pycoin",
-            "stars": 1440,
+            "stars": 1441,
             "topics": [
               "altcoins",
               "bip32",
@@ -46,7 +46,7 @@
             "open_issues": 14,
             "owner": "bitjson",
             "repo": "qr-code",
-            "stars": 1384,
+            "stars": 1385,
             "topics": [
               "animated",
               "bch",
@@ -80,7 +80,7 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-25T21:10:42Z",
-            "open_issues": 6,
+            "open_issues": 7,
             "owner": "libbitcoin",
             "repo": "libbitcoin-explorer",
             "stars": 645,
@@ -577,8 +577,8 @@
             "id": 16648618,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-24T11:43:04Z",
-            "open_issues": 178,
+            "last_commit": "2026-11-26T15:17:59Z",
+            "open_issues": 177,
             "owner": "bitcoin-core",
             "repo": "secp256k1",
             "stars": 2508,
@@ -678,7 +678,7 @@
             "open_issues": 101,
             "owner": "bitpay",
             "repo": "bitcore",
-            "stars": 4978,
+            "stars": 4980,
             "topics": []
           },
           "first_seen": "2026-08-28T23:07:25.964Z"
@@ -1049,7 +1049,7 @@
             "language": "Ruby",
             "license": "MIT",
             "last_commit": "2026-11-21T06:41:17Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "azuchi",
             "repo": "bech32rb",
             "stars": 22,
@@ -1105,10 +1105,10 @@
             "language": "Rust",
             "license": "CC0-1.0",
             "last_commit": "2026-11-23T21:13:26Z",
-            "open_issues": 468,
+            "open_issues": 470,
             "owner": "rust-bitcoin",
             "repo": "rust-bitcoin",
-            "stars": 2699,
+            "stars": 2698,
             "topics": []
           },
           "first_seen": "2026-08-28T23:07:25.964Z"
@@ -1156,7 +1156,7 @@
             "open_issues": 20,
             "owner": "richardkiss",
             "repo": "pycoin",
-            "stars": 1440,
+            "stars": 1441,
             "topics": [
               "altcoins",
               "bip32",
@@ -1449,7 +1449,7 @@
             "open_issues": 11,
             "owner": "anders94",
             "repo": "blockchain-demo",
-            "stars": 5663,
+            "stars": 5664,
             "topics": [
               "bitcoin",
               "blockchain",
@@ -1612,7 +1612,7 @@
             "open_issues": 69,
             "owner": "bitauth",
             "repo": "chaingraph",
-            "stars": 60,
+            "stars": 59,
             "topics": [
               "bitcoin",
               "bitcoin-cash",
@@ -1685,7 +1685,7 @@
             "open_issues": 400,
             "owner": "btcsuite",
             "repo": "btcd",
-            "stars": 6718,
+            "stars": 6717,
             "topics": [
               "bitcoin",
               "btcd",
@@ -1710,7 +1710,7 @@
             "open_issues": 101,
             "owner": "bitpay",
             "repo": "bitcore",
-            "stars": 4978,
+            "stars": 4980,
             "topics": []
           },
           "first_seen": "2026-08-28T23:07:25.964Z"
@@ -1800,7 +1800,7 @@
             "open_issues": 195,
             "owner": "bitcoinbook",
             "repo": "bitcoinbook",
-            "stars": 25365,
+            "stars": 25367,
             "topics": [
               "bitcoin",
               "bitcoin-api",
@@ -1824,10 +1824,10 @@
             "language": "Wikitext",
             "license": null,
             "last_commit": "2026-11-25T14:24:35Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "bitcoin",
             "repo": "bips",
-            "stars": 11051,
+            "stars": 11052,
             "topics": []
           },
           "first_seen": "2026-09-05T16:09:19.157Z"
@@ -1915,7 +1915,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T22:38:34.626Z",
+    "last_updated": "2026-11-26T22:28:46.490Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of bitcoin services and tools for software developers",
