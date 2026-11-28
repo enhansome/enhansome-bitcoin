@@ -267,6 +267,48 @@
         },
         {
           "node_type": "item",
+          "title": "Kandle",
+          "description": "Open-source browser charting app for Bitcoin and other crypto, stocks and forex, with live exchange data, indicators, drawing tools, alerts, bar replay and scripted strategy backtests.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Free, open-source charts for crypto, stocks and forex that your AI agent can drive. Indicators, drawing tools, scripts with strategy backtests, alerts, bar replay and multi-chart layouts, with an MCP server for Claude Code, Codex, Cursor and Gemini CLI.",
+            "homepage": "https://kernel-hunter.github.io/kandle/",
+            "id": 1421226339,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-19T10:43:25Z",
+            "open_issues": 4,
+            "owner": "Kernel-Hunter",
+            "repo": "kandle",
+            "stars": 18,
+            "topics": [
+              "ai-agents",
+              "algorithmic-trading",
+              "backtesting",
+              "candlestick-chart",
+              "charting",
+              "charts",
+              "claude-code",
+              "crypto",
+              "cryptocurrency",
+              "forex",
+              "indicators",
+              "mcp",
+              "mcp-server",
+              "open-source",
+              "stock-market",
+              "stocks",
+              "technical-analysis",
+              "trading",
+              "trading-tools",
+              "tradingview-alternative"
+            ]
+          },
+          "first_seen": "2026-11-28T21:08:53.321Z"
+        },
+        {
+          "node_type": "item",
           "title": "Lightning Memory",
           "description": "Open-source memory layer for AI agents in the Bitcoin/Lightning economy. L402 payment gateway, vendor reputation, spending anomaly detection.",
           "children": [],
@@ -306,6 +348,45 @@
             ]
           },
           "first_seen": "2026-08-28T23:07:25.964Z"
+        },
+        {
+          "node_type": "item",
+          "title": "btc-toolkit",
+          "description": "Zero-dependency Python CLI to read and verify Bitcoin from the terminal: OP_RETURN messages and inscriptions, raw transaction decoding, offline address validation, and Merkle-proof verification against the block's proof of work. Install with pip, pipx, uv or Homebrew.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Read and verify Bitcoin from your terminal: OP_RETURN, inscriptions, raw transactions, offline address checks, Merkle-proof verify. Zero dependencies, no Bitcoin Core.",
+            "homepage": "https://pypi.org/project/btc-toolkit/",
+            "id": 1203384792,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-28T10:15:40Z",
+            "open_issues": 4,
+            "owner": "devdavidejesus",
+            "repo": "btc-toolkit",
+            "stars": 5,
+            "topics": [
+              "bech32",
+              "bitcoin",
+              "bitcoin-cli",
+              "bitcoin-tools",
+              "blockchain",
+              "cli",
+              "command-line-tool",
+              "developer-tools",
+              "inscriptions",
+              "mempool",
+              "mempool-space",
+              "merkle-proof",
+              "op-return",
+              "ordinals",
+              "proof-of-work",
+              "python",
+              "raw-transaction"
+            ]
+          },
+          "first_seen": "2026-11-28T21:08:53.321Z"
         },
         {
           "node_type": "item",
@@ -578,7 +659,7 @@
             "language": "C",
             "license": "MIT",
             "last_commit": "2026-11-27T09:20:08Z",
-            "open_issues": 178,
+            "open_issues": 179,
             "owner": "bitcoin-core",
             "repo": "secp256k1",
             "stars": 2508,
@@ -650,7 +731,7 @@
             "open_issues": 59,
             "owner": "bitcoinjs",
             "repo": "bitcoinjs-lib",
-            "stars": 6004,
+            "stars": 6003,
             "topics": [
               "bitcoin",
               "bitcoinjs",
@@ -699,7 +780,7 @@
             "open_issues": 201,
             "owner": "bcoin-org",
             "repo": "bcoin",
-            "stars": 3059,
+            "stars": 3058,
             "topics": [
               "bitcoin",
               "cryptocurrency",
@@ -725,7 +806,7 @@
             "open_issues": 3,
             "owner": "paulmillr",
             "repo": "noble-curves",
-            "stars": 974,
+            "stars": 975,
             "topics": [
               "bitcoin",
               "bls12-381",
@@ -767,7 +848,7 @@
             "open_issues": 0,
             "owner": "paulmillr",
             "repo": "noble-secp256k1",
-            "stars": 886,
+            "stars": 888,
             "topics": [
               "bitcoin",
               "cryptography",
@@ -1006,7 +1087,7 @@
             "open_issues": 39,
             "owner": "lian",
             "repo": "bitcoin-ruby",
-            "stars": 922,
+            "stars": 921,
             "topics": []
           },
           "first_seen": "2026-08-28T23:07:25.964Z"
@@ -1104,7 +1185,7 @@
             "id": 21982089,
             "language": "Rust",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-23T21:13:26Z",
+            "last_commit": "2026-11-28T07:14:47Z",
             "open_issues": 468,
             "owner": "rust-bitcoin",
             "repo": "rust-bitcoin",
@@ -1298,7 +1379,7 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2026-11-23T12:02:51Z",
-            "open_issues": 34,
+            "open_issues": 35,
             "owner": "knowm",
             "repo": "XChange",
             "stars": 4101,
@@ -1449,7 +1530,7 @@
             "open_issues": 11,
             "owner": "anders94",
             "repo": "blockchain-demo",
-            "stars": 5664,
+            "stars": 5663,
             "topics": [
               "bitcoin",
               "blockchain",
@@ -1638,7 +1719,7 @@
             "id": 1320220247,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-22T09:21:27Z",
+            "last_commit": "2026-11-28T15:07:16Z",
             "open_issues": 0,
             "owner": "amenano",
             "repo": "nodsig",
@@ -1685,7 +1766,7 @@
             "open_issues": 400,
             "owner": "btcsuite",
             "repo": "btcd",
-            "stars": 6717,
+            "stars": 6716,
             "topics": [
               "bitcoin",
               "btcd",
@@ -1800,7 +1881,7 @@
             "open_issues": 195,
             "owner": "bitcoinbook",
             "repo": "bitcoinbook",
-            "stars": 25365,
+            "stars": 25361,
             "topics": [
               "bitcoin",
               "bitcoin-api",
@@ -1915,7 +1996,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:11:34.856Z",
+    "last_updated": "2026-11-28T21:08:53.321Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of bitcoin services and tools for software developers",
@@ -1923,14 +2004,14 @@
       "id": 36278089,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-25T13:14:36Z",
-      "open_issues": 43,
+      "last_commit": "2026-11-28T08:25:42Z",
+      "open_issues": 19,
       "owner": "igorbarinov",
       "repo": "awesome-bitcoin",
       "stars": 1357,
       "topics": []
     },
-    "original_repository_sha": "1357b0ee15cb36396cf46adf26b978a9e7f429e7",
+    "original_repository_sha": "ea40972a8f15f4e4e63242131bc182c705a30cbf",
     "enhanced_repository": "enhansome/enhansome-bitcoin",
     "enhanced_repository_description": null,
     "title": "Awesome Bitcoin with stars"
